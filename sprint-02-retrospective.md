@@ -1,4 +1,4 @@
-# Sprint Retrospective — Sprint [01]
+# Sprint Retrospective — Sprint [02]
 
 - **Tim** · [5 Quadratech]
 - **Tanggal** · 28 Desember 2026
